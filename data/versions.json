@@ -1,0 +1,1157 @@
+{
+  "lastUpdated": "2026-05-23",
+  "versions": [
+    {
+      "version": "1.0",
+      "name": "Welcome To Teyvat",
+      "releaseDate": "2020-09-28",
+      "region": "Mondstadt",
+      "new5Stars": [
+        "Venti",
+        "Klee"
+      ],
+      "all5Stars": [
+        "Venti",
+        "Klee"
+      ],
+      "banner4Stars": null,
+      "abyssF12": null,
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/61/Splashscreen_Welcome_To_Teyvat.png/revision/latest?cb=20201111055947",
+      "events": null
+    },
+    {
+      "version": "1.1",
+      "name": "A New Star Approaches",
+      "releaseDate": "2020-11-11",
+      "region": "Liyue",
+      "new5Stars": [
+        "Childe",
+        "Zhongli"
+      ],
+      "all5Stars": [
+        "Childe",
+        "Zhongli"
+      ],
+      "banner4Stars": null,
+      "abyssF12": null,
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/8/87/Splashscreen_A_New_Star_Approaches.png/revision/latest?cb=20201111054636",
+      "events": [
+        "Gliding Challenge",
+        "Unreconciled Stars"
+      ]
+    },
+    {
+      "version": "1.2",
+      "name": "The Chalk Prince and the Dragon",
+      "releaseDate": "2020-12-23",
+      "region": "Dragonspine",
+      "new5Stars": [
+        "Albedo",
+        "Ganyu"
+      ],
+      "all5Stars": [
+        "Albedo",
+        "Ganyu"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Rock Shieldwall Mitachurl",
+        "Blazing Axe Mitachurl",
+        "Rock Shield Hilichurl Guard",
+        "Eye of the Storm",
+        "Ruin Guard",
+        "Treasure Hoarders: Gravedigger"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/5/59/Splashscreen_The_Chalk_Prince_and_the_Dragon.png/revision/latest?cb=20201223013712",
+      "events": [
+        "Lost Riches",
+        "The Chalk Prince and the Dragon"
+      ]
+    },
+    {
+      "version": "1.3",
+      "name": "All That Glitters",
+      "releaseDate": "2021-02-03",
+      "region": "Liyue",
+      "new5Stars": [
+        "Xiao",
+        "Hu Tao"
+      ],
+      "all5Stars": [
+        "Xiao",
+        "Hu Tao"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Geovishap (Pyro)",
+        "Geovishap (Electro)",
+        "Geovishap (Hydro)",
+        "Geovishap (Cryo)",
+        "Fatui Electro Cicin Mage",
+        "Lightning Bolt Matrix"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Splashscreen_All_That_Glitters.png/revision/latest?cb=20210202225753",
+      "events": [
+        "Night Sky's Grace",
+        "Vishaps and Where to Find Them"
+      ]
+    },
+    {
+      "version": "1.4",
+      "name": "Invitation of Windblume",
+      "releaseDate": "2021-03-17",
+      "region": "Mondstadt",
+      "new5Stars": [],
+      "all5Stars": [
+        "Venti",
+        "Zhongli"
+      ],
+      "banner4Stars": null,
+      "abyssF12": null,
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/ee/Splashscreen_Invitation_of_Windblume.png/revision/latest?cb=20210316231453",
+      "events": [
+        "Hangout Events",
+        "Contending Tides"
+      ]
+    },
+    {
+      "version": "1.5",
+      "name": "Beneath the Light of Jadeite",
+      "releaseDate": "2021-04-28",
+      "region": "Liyue",
+      "new5Stars": [
+        "Eula"
+      ],
+      "all5Stars": [
+        "Eula",
+        "Zhongli"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Geovishap (Electro)",
+        "Pyro Whopperflower",
+        "Geovishap (Hydro)",
+        "Cryo Whopperflower",
+        "Treasure Hoarders: Pugilist",
+        "Treasure Hoarders: Crusher"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/b/b1/Splashscreen_Beneath_the_Light_of_Jadeite.png/revision/latest?cb=20210427234002",
+      "events": [
+        "Battlefront: Misty Dungeon",
+        "Energy Amplifier Initiation"
+      ]
+    },
+    {
+      "version": "1.6",
+      "name": "Midsummer Island Adventure",
+      "releaseDate": "2021-06-09",
+      "region": "Golden Apple Archipelago",
+      "new5Stars": [
+        "Kazuha"
+      ],
+      "all5Stars": [
+        "Kazuha",
+        "Klee"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Geovishap (Electro)",
+        "Geovishap (Cryo)",
+        "Geovishap (Hydro)",
+        "Treasure Hoarders: Pugilist",
+        "Treasure Hoarders: Crusher",
+        "Treasure Hoarders: Pyro Potioneer"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/0e/Splashscreen_Midsummer_Island_Adventure.png/revision/latest?cb=20210608231926",
+      "events": [
+        "Kaboomball Kombat",
+        "Whirlpool off to Starboard... Full Speed Ahead!"
+      ]
+    },
+    {
+      "version": "2.0",
+      "name": "The Immovable God and the Eternal Euthymia",
+      "releaseDate": "2021-07-21",
+      "region": "Inazuma",
+      "new5Stars": [
+        "Ayaka",
+        "Yoimiya"
+      ],
+      "all5Stars": [
+        "Ayaka",
+        "Yoimiya"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Nobushi: Jintouban",
+        "Nobushi: Hitsukeban",
+        "Nobushi: Kikouban",
+        "Kairagi: Dancing Thunder",
+        "Kairagi: Fiery Might",
+        "Fatui Pyro Agent"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/6f/Splashscreen_The_Immovable_God_and_the_Eternal_Euthymia.png/revision/latest?cb=20210720224824",
+      "events": [
+        "Theater Mechanicus: Stage of Wonders",
+        "Thunder Sojourn"
+      ]
+    },
+    {
+      "version": "2.1",
+      "name": "Floating World Under the Moonlight",
+      "releaseDate": "2021-09-01",
+      "region": "Inazuma",
+      "new5Stars": [
+        "Raiden Shogun",
+        "Kokomi"
+      ],
+      "all5Stars": [
+        "Raiden Shogun",
+        "Kokomi"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Nobushi: Hitsukeban",
+        "Treasure Hoarders: Pyro Potioneer",
+        "Treasure Hoarders: Hydro Potioneer",
+        "Treasure Hoarders: Electro Potioneer",
+        "Treasure Hoarders: Cryo Potioneer",
+        "Nobushi: Kikouban"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/35/Splashscreen_Floating_World_Under_the_Moonlight.png/revision/latest?cb=20210831224828",
+      "events": [
+        "Moonlight Merriment",
+        "Passage of Clouds and Stars"
+      ]
+    },
+    {
+      "version": "2.2",
+      "name": "Into the Perilous Labyrinth of Fog",
+      "releaseDate": "2021-10-13",
+      "region": "Inazuma",
+      "new5Stars": [],
+      "all5Stars": [
+        "Childe",
+        "Hu Tao"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Nobushi: Jintouban",
+        "Nobushi: Hitsukeban",
+        "Nobushi: Kikouban",
+        "Fatui Pyro Agent",
+        "Geovishap (Electro)",
+        "Hydro Mimic Boar"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/5/54/Splashscreen_Into_the_Perilous_Labyrinth_of_Fog.png/revision/latest?cb=20211012231638",
+      "events": [
+        "Dreams of Bloom",
+        "Shadow of the Ancients"
+      ]
+    },
+    {
+      "version": "2.3",
+      "name": "Shadows Amidst Snowstorms",
+      "releaseDate": "2021-11-24",
+      "region": "Dragonspine",
+      "new5Stars": [
+        "Itto"
+      ],
+      "all5Stars": [
+        "Albedo",
+        "Itto"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Thundercraven Rifthound Whelp",
+        "Thundercraven Rifthound",
+        "Rockfond Rifthound Whelp",
+        "Rockfond Rifthound",
+        "Geovishap (Pyro)",
+        "Geovishap (Cryo)"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/8/8e/Splashscreen_Shadows_Amidst_Snowstorms.png/revision/latest?cb=20211123232013",
+      "events": [
+        "Shadows Amidst Snowstorms",
+        "Energy Amplifier Fruition"
+      ]
+    },
+    {
+      "version": "2.4",
+      "name": "Fleeting Colors in Flight",
+      "releaseDate": "2022-01-05",
+      "region": "Liyue",
+      "new5Stars": [
+        "Shenhe"
+      ],
+      "all5Stars": [
+        "Shenhe",
+        "Xiao",
+        "Zhongli",
+        "Ganyu"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Honed Spirit",
+        "Perpetual Mechanical Array",
+        "Rockfond Rifthound Whelp",
+        "Abyss Lector: Fathomless Flames",
+        "Dendro Samachurl",
+        "Pyro Abyss Mage"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c5/Splashscreen_Fleeting_Colors_in_Flight.png/revision/latest?cb=20220104232818",
+      "events": [
+        "Flowing Lights and Colors",
+        "A Study in Potions"
+      ]
+    },
+    {
+      "version": "2.5",
+      "name": "When the Sakura Bloom",
+      "releaseDate": "2022-02-16",
+      "region": "Inazuma",
+      "new5Stars": [
+        "Yae Miko"
+      ],
+      "all5Stars": [
+        "Yae Miko",
+        "Raiden Shogun",
+        "Kokomi"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Thundercraven Rifthound Whelp",
+        "Thundercraven Rifthound",
+        "Primordial Bathysmal Vishap Hatchling",
+        "Rimebiter Bathysmal Vishap Hatchling",
+        "Primordial Bathysmal Vishap",
+        "Ruin Grader"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Splashscreen_When_the_Sakura_Bloom.png/revision/latest?cb=20220215231345",
+      "events": [
+        "Hyakunin Ikki",
+        "Of Drink A-Dreaming"
+      ]
+    },
+    {
+      "version": "2.6",
+      "name": "Zephyr of the Violet Garden",
+      "releaseDate": "2022-03-30",
+      "region": "Liyue",
+      "new5Stars": [
+        "Ayato"
+      ],
+      "all5Stars": [
+        "Ayato",
+        "Venti",
+        "Ayaka"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Nobushi: Jintouban",
+        "Nobushi: Hitsukeban",
+        "Nobushi: Kikouban",
+        "Treasure Hoarders: Hydro Potioneer",
+        "Treasure Hoarders: Cryo Potioneer",
+        "Kairagi: Dancing Thunder"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/b/b4/Splashscreen_Zephyr_of_the_Violet_Garden.png/revision/latest?cb=20220329232038",
+      "events": [
+        "Vibro-Crystal Research",
+        "Outside the Canvas, Inside the Lens"
+      ]
+    },
+    {
+      "version": "2.7",
+      "name": "Hidden Dreams in the Depths",
+      "releaseDate": "2022-05-31",
+      "region": "Liyue",
+      "new5Stars": [
+        "Yelan"
+      ],
+      "all5Stars": [
+        "Yelan",
+        "Xiao",
+        "Itto"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Cryo Whopperflower",
+        "Electro Whopperflower",
+        "Geovishap (Cryo)",
+        "Geovishap (Electro)",
+        "Ruin Guard",
+        "Rumbling Stone"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/ce/Splashscreen_Hidden_Dreams_in_the_Depths.png/revision/latest?cb=20220531005736",
+      "events": [
+        "The Almighty Arataki Great and Glorious Drumalong Festival",
+        "Perilous Trail"
+      ]
+    },
+    {
+      "version": "2.8",
+      "name": "Summer Fantasia",
+      "releaseDate": "2022-07-13",
+      "region": "Golden Apple Archipelago",
+      "new5Stars": [],
+      "all5Stars": [
+        "Kazuha",
+        "Klee"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Frostarm Lawachurl",
+        "Ice Shieldwall Mitachurl",
+        "Cryo Samachurl",
+        "Pyro Hilichurl Shooter",
+        "Cryo Hilichurl Shooter",
+        "Electro Hilichurl Shooter"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Splashscreen_Summer_Fantasia.png/revision/latest?cb=20220713003158",
+      "events": [
+        "Leaves in the Wind",
+        "Sparkling Steps"
+      ]
+    },
+    {
+      "version": "3.0",
+      "name": "The Morn a Thousand Roses Brings",
+      "releaseDate": "2022-08-24",
+      "region": "Sumeru",
+      "new5Stars": [
+        "Tighnari"
+      ],
+      "all5Stars": [
+        "Tighnari",
+        "Zhongli",
+        "Ganyu",
+        "Kokomi"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Hydro Slime",
+        "Stretchy Pyro Fungus",
+        "Whirling Cryo Fungus",
+        "Floating Hydro Fungus",
+        "Stretchy Geo Fungus",
+        "Whirling Electro Fungus"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/8/86/Splashscreen_The_Morn_a_Thousand_Roses_Brings.png/revision/latest?cb=20220823233721",
+      "events": [
+        "Tablet Analytics",
+        "Lost Riches"
+      ]
+    },
+    {
+      "version": "3.1",
+      "name": "King Deshret and the Three Magi",
+      "releaseDate": "2022-09-28",
+      "region": "Sumeru",
+      "new5Stars": [
+        "Cyno",
+        "Nilou"
+      ],
+      "all5Stars": [
+        "Cyno",
+        "Nilou",
+        "Albedo",
+        "Venti"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Floating Anemo Fungus",
+        "Whirling Cryo Fungus",
+        "Whirling Pyro Fungus",
+        "Floating Dendro Fungus",
+        "Stretchy Anemo Fungus",
+        "Stretchy Electro Fungus"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/fe/Splashscreen_King_Deshret_and_the_Three_Magi.png/revision/latest?cb=20220927231059",
+      "events": [
+        "Of Travels and Treasures: A Thank-You Gift",
+        "Of Ballads and Brews"
+      ]
+    },
+    {
+      "version": "3.2",
+      "name": "Akasha Pulses, the Kalpa Flame Rises",
+      "releaseDate": "2022-11-02",
+      "region": "Sumeru",
+      "new5Stars": [
+        "Nahida"
+      ],
+      "all5Stars": [
+        "Nahida",
+        "Yoimiya",
+        "Childe"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Thundercraven Rifthound",
+        "Thundercraven Rifthound Whelp",
+        "Thunder Manifestation",
+        "Shadowy Husk: Standard Bearer",
+        "Shadowy Husk: Line Breaker",
+        "Black Serpent Knight: Windcutter"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/30/Splashscreen_Akasha_Pulses%2C_the_Kalpa_Flame_Rises.png/revision/latest?cb=20221101232412",
+      "events": [
+        "Hypostatic Symphony: Dissonant Verse",
+        "Adventurer's Trials"
+      ]
+    },
+    {
+      "version": "3.3",
+      "name": "All Senses Clear, All Existence Void",
+      "releaseDate": "2022-12-07",
+      "region": "Sumeru",
+      "new5Stars": [
+        "Scaramouche"
+      ],
+      "all5Stars": [
+        "Scaramouche",
+        "Raiden Shogun"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Perpetual Mechanical Array",
+        "Fatui Skirmisher - Geochanter Bracer",
+        "Eremite Desert Clearwater",
+        "Eremite Sunfrost",
+        "Eremite Stone Enchanter",
+        "Rumbling Stone"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/11/Splashscreen_All_Senses_Clear%2C_All_Existence_Void.png/revision/latest?cb=20221207004658",
+      "events": [
+        "Misty Dungeon: Realm of Sand",
+        "Across the Wilderness"
+      ]
+    },
+    {
+      "version": "3.4",
+      "name": "The Exquisite Night Chimes",
+      "releaseDate": "2023-01-18",
+      "region": "Liyue",
+      "new5Stars": [
+        "Alhaitham"
+      ],
+      "all5Stars": [
+        "Alhaitham",
+        "Xiao",
+        "Hu Tao"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Ruin Guard",
+        "Ruin Drake: Earthguard",
+        "Ruin Grader",
+        "Cryo Whopperflower",
+        "Pyro Whopperflower",
+        "Electro Whopperflower"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2a/Splashscreen_The_Exquisite_Night_Chimes.png/revision/latest?cb=20230117232111",
+      "events": [
+        "Almighty Arataki Extraordinary and Exhilarating Extreme Beetle Brawl",
+        "May Fortune Find You"
+      ]
+    },
+    {
+      "version": "3.5",
+      "name": "Windblume's Breath",
+      "releaseDate": "2023-02-27",
+      "region": "Mondstadt",
+      "new5Stars": [
+        "Dehya"
+      ],
+      "all5Stars": [
+        "Dehya",
+        "Cyno",
+        "Eula"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Eremite Scorching Loremaster",
+        "Tracking Fire Ball",
+        "aura",
+        "Eremite Daythunder",
+        "Abyss Herald: Frost Fall",
+        "Eremite Floral Ring-Dancer"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/69/Splashscreen_Windblume%27s_Breath.png/revision/latest?cb=20230301014653",
+      "events": [
+        "Vibro-Crystal Verification",
+        "Windblume's Breath"
+      ]
+    },
+    {
+      "version": "3.6",
+      "name": "A Parade of Providence",
+      "releaseDate": "2023-04-12",
+      "region": "Sumeru",
+      "new5Stars": [
+        "Baizhu"
+      ],
+      "all5Stars": [
+        "Baizhu",
+        "Nahida",
+        "Alhaitham"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Ruin Hunter",
+        "Ruin Destroyer",
+        "Ruin Defender",
+        "Consecrated Fanged Beast",
+        "Consecrated Horned Crocodile",
+        "Winged Dendroshroom"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/ef/Splashscreen_A_Parade_of_Providence.png/revision/latest?cb=20230411231259",
+      "events": [
+        "Brewing Developments",
+        "Fulminating Sandstorm"
+      ]
+    },
+    {
+      "version": "3.7",
+      "name": "Duel! The Summoners' Summit!",
+      "releaseDate": "2023-05-24",
+      "region": "Mondstadt",
+      "new5Stars": [],
+      "all5Stars": [
+        "Yae Miko",
+        "Yoimiya"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Cryo Whopperflower",
+        "Pyro Whopperflower",
+        "Primal Construct: Repulsor",
+        "Primal Construct: Reshaper",
+        "Primal Construct: Prospector",
+        "Cryo Abyss Mage"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2d/Splashscreen_Duel%21_The_Summoners%27_Summit%21.png/revision/latest?cb=20230523230125",
+      "events": [
+        "Fayz Trials: Hypothesis",
+        "Divine Ingenuity: Collector's Chapter"
+      ]
+    },
+    {
+      "version": "3.8",
+      "name": "Secret Summer Paradise",
+      "releaseDate": "2023-07-05",
+      "region": "Golden Apple Archipelago",
+      "new5Stars": [],
+      "all5Stars": [
+        "Eula",
+        "Klee",
+        "Kazuha"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Rockfond Rifthound Whelp",
+        "Thundercraven Rifthound Whelp",
+        "Rockfond Rifthound",
+        "Thundercraven Rifthound",
+        "Abyss Lector: Fathomless Flames",
+        "Primal Construct: Repulsor"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/6e/Splashscreen_Secret_Summer_Paradise.png/revision/latest?cb=20230704231605",
+      "events": [
+        "The Forge Realm's Temper: Endless Swarm",
+        "Shared Sight"
+      ]
+    },
+    {
+      "version": "4.0",
+      "name": "As Light Rain Falls Without Reason",
+      "releaseDate": "2023-08-16",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Lyney"
+      ],
+      "all5Stars": [
+        "Lyney",
+        "Yelan",
+        "Yoimiya"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Maguu Kenki",
+        "Tainted Water-Splitting Phantasm",
+        "Tainted Water-Spouting Phantasm",
+        "Construction Specialist Mek - Pneuma",
+        "Suppression Specialist Mek - Pneuma",
+        "Fatui Cryo Cicin Mage"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/cf/Splashscreen_As_Light_Rain_Falls_Without_Reason.png/revision/latest?cb=20230815234453",
+      "events": [
+        "The Curtain Never Falls on Magic",
+        "Verdict of Blades"
+      ]
+    },
+    {
+      "version": "4.1",
+      "name": "To the Stars Shining in the Depths",
+      "releaseDate": "2023-09-27",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Neuvillette",
+        "Wriothesley"
+      ],
+      "all5Stars": [
+        "Neuvillette",
+        "Wriothesley",
+        "Hu Tao",
+        "Venti"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Millennial Pearl Seahorse",
+        "Rockfond Rifthound Whelp",
+        "Thundercraven Rifthound Whelp",
+        "Rockfond Rifthound",
+        "Thundercraven Rifthound",
+        "Pyro Abyss Mage"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a4/Splashscreen_To_the_Stars_Shining_in_the_Depths.png/revision/latest?cb=20230926233411",
+      "events": [
+        "Bathing in Flowing Moonlight",
+        "Dodoco's Bomb-Tastic Adventure"
+      ]
+    },
+    {
+      "version": "4.2",
+      "name": "Masquerade of the Guilty",
+      "releaseDate": "2023-11-08",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Furina"
+      ],
+      "all5Stars": [
+        "Furina",
+        "Baizhu"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Pyro Abyss Mage",
+        "Smoldering Flames",
+        "Dendro Samachurl",
+        "Thundercraven Rifthound",
+        "Abyss Lector: Fathomless Flames",
+        "Large Overgrown Breacher Primus"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/cb/Splashscreen_Masquerade_of_the_Guilty.png/revision/latest?cb=20231107232412",
+      "events": [
+        "Graph Adversarial Technology Experiment Log",
+        "Lil' Fungi's Fun-Tastic Fiesta"
+      ]
+    },
+    {
+      "version": "4.3",
+      "name": "Roses and Muskets",
+      "releaseDate": "2023-12-20",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Navia"
+      ],
+      "all5Stars": [
+        "Navia",
+        "Cyno",
+        "Ayaka"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Perpetual Mechanical Array",
+        "Thunder Manifestation",
+        "Construction Specialist Mek - Pneuma",
+        "Ruin Guard",
+        "Ruin Grader",
+        "Large Geo Slime"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/35/Splashscreen_Roses_and_Muskets.png/revision/latest?cb=20231219230231",
+      "events": [
+        "Lost Riches",
+        "Gazing Up at Eternity, Looking Down at the World"
+      ]
+    },
+    {
+      "version": "4.4",
+      "name": "Vibrant Harriers Aloft in Spring Breeze",
+      "releaseDate": "2024-01-31",
+      "region": "Liyue",
+      "new5Stars": [
+        "Xianyun"
+      ],
+      "all5Stars": [
+        "Xianyun",
+        "Nahida",
+        "Nilou"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Construction Specialist Mek - Ousia",
+        "Large Overgrown Breacher Primus",
+        "Ruin Serpent",
+        "Eremite Stone Enchanter",
+        "Eremite Galehunter",
+        "Eremite Floral Ring-Dancer"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/d1/Splashscreen_Vibrant_Harriers_Aloft_in_Spring_Breeze.png/revision/latest?cb=20240130232313",
+      "events": [
+        "Receiver of Friends From Afar",
+        "May Fortune Find You"
+      ]
+    },
+    {
+      "version": "4.5",
+      "name": "Aloy's Resolution",
+      "releaseDate": "2024-03-13",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Chiori"
+      ],
+      "all5Stars": [
+        "Chiori",
+        "Itto",
+        "Wanderer"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Large Overgrown Breacher Primus",
+        "Pyro Abyss Mage",
+        "Smoldering Flames",
+        "Veteran Frost Operative",
+        "Veteran Wind Operative",
+        "Jadeplume Terrorshroom"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/4b/Splashscreen_Blades_Weaving_Betwixt_Brocade.png/revision/latest?cb=20240312233455",
+      "events": [
+        "Feline Fortress Furrdyssey",
+        "Alchemical Ascension"
+      ]
+    },
+    {
+      "version": "4.6",
+      "name": "Two Realms Merge, Hunting in the Dark",
+      "releaseDate": "2024-04-24",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Arlecchino"
+      ],
+      "all5Stars": [
+        "Arlecchino",
+        "Lyney",
+        "Baizhu"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Maguu Kenki: Mask of Terror",
+        "Maguu Kenki: Lone Gale",
+        "Maguu Kenki: Galloping Frost",
+        "Kairagi: Dancing Thunder",
+        "Kairagi: Fiery Might",
+        "Mirror Maiden"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/ee/Splashscreen_Two_Worlds_Aflame%2C_the_Crimson_Night_Fades.png/revision/latest?cb=20240423231740",
+      "events": [
+        "Iridescent Arataki Rockin' For Life Tour de Force of Awesomeness",
+        "Vibro-Crystal Applications"
+      ]
+    },
+    {
+      "version": "4.7",
+      "name": "Sword and Flower",
+      "releaseDate": "2024-06-05",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Clorinde",
+        "Sigewinne"
+      ],
+      "all5Stars": [
+        "Clorinde",
+        "Sigewinne",
+        "Navia",
+        "Neuvillette"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Primal Construct: Repulsor",
+        "Primal Construct: Reshaper",
+        "Primal Construct: Prospector",
+        "Ruin Guard",
+        "Ruin Drake: Earthguard",
+        "Eremite Scorching Loremaster"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/37/Splashscreen_An_Everlasting_Dream_Intertwined.png/revision/latest?cb=20240604233637",
+      "events": [
+        "Mutual Security Enhancing Simulation",
+        "Endless Forms Most Martial"
+      ]
+    },
+    {
+      "version": "4.8",
+      "name": "Summertide Scales and Stories",
+      "releaseDate": "2024-07-17",
+      "region": "Fontaine",
+      "new5Stars": [
+        "Emilie"
+      ],
+      "all5Stars": [
+        "Emilie",
+        "Kazuha",
+        "Clorinde"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Perpetual Mechanical Array",
+        "Tainted Water-Spouting Phantasm",
+        "Hydro Tulpa",
+        "Ruin Grader",
+        "Thundercraven Rifthound",
+        "Construction Specialist Mek - Ousia"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/04/Splashscreen_Summertide_Scales_and_Tales.png/revision/latest?cb=20240716230934",
+      "events": [
+        "Bing-Bang Finchball",
+        "Outside the Canvas, Inside the Lens: Dew-Kissed Chapter"
+      ]
+    },
+    {
+      "version": "5.0",
+      "name": "Valley Beasts Parade, Gales Sweep Through",
+      "releaseDate": "2024-08-28",
+      "region": "Natlan",
+      "new5Stars": [
+        "Mualani",
+        "Kinich"
+      ],
+      "all5Stars": [
+        "Mualani",
+        "Kinich"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Kairagi: Fiery Might",
+        "Nobushi: Jintouban",
+        "Veteran Fatui Skirmisher - Pyroslinger Bracer",
+        "Veteran Fatui Skirmisher - Cryogunner Legionnaire",
+        "Ruin Drake: Skywatch",
+        "Eremite Scorching Loremaster"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/d6/Splashscreen_Flowers_Resplendent_on_the_Sun-Scorched_Sojourn.png/revision/latest?cb=20240827230421",
+      "events": [
+        "Dodoco's Boom-Bastic Escapades",
+        "Where the Springs Return (Event)"
+      ]
+    },
+    {
+      "version": "5.1",
+      "name": "Flowers Resplendent on the Sun-Warmed Peak",
+      "releaseDate": "2024-10-09",
+      "region": "Natlan",
+      "new5Stars": [
+        "Xilonen"
+      ],
+      "all5Stars": [
+        "Xilonen",
+        "Neuvillette",
+        "Hu Tao"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Consecrated Red Vulture",
+        "Consecrated Scorpion",
+        "Primordial Bathysmal Vishap Hatchling",
+        "Large Shatterstone Breacher Primus",
+        "Praetorian Golem",
+        "Blazing Axe Mitachurl"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/d1/Splashscreen_The_Rainbow_Destined_to_Burn.png/revision/latest?cb=20241008230303",
+      "events": [
+        "Feast of Pursuit",
+        "Land of Vibrant Stone and Flaming Springs (Event)"
+      ]
+    },
+    {
+      "version": "5.2",
+      "name": "Clash of Frost and Flame",
+      "releaseDate": "2024-11-20",
+      "region": "Natlan",
+      "new5Stars": [
+        "Chasca"
+      ],
+      "all5Stars": [
+        "Chasca",
+        "Zhongli",
+        "Lyney"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Fluid Avatar of Lava",
+        "Eremite Floral Ring-Dancer",
+        "Eremite Scorching Loremaster",
+        "Consecrated Red Vulture",
+        "Consecrated Horned Crocodile",
+        "Geovishap (Hydro)"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/d2/Splashscreen_Tapestry_of_Spirit_and_Flame.png/revision/latest?cb=20241119230115",
+      "events": [
+        "Facing the Windborne Cliff and City of Flowing Ash (Event)",
+        "Adventurer's Trials: Metamorphosis"
+      ]
+    },
+    {
+      "version": "5.3",
+      "name": "Fires of Fortune and Festivity Abound",
+      "releaseDate": "2025-01-01",
+      "region": "Natlan",
+      "new5Stars": [
+        "Mavuika",
+        "Citlali"
+      ],
+      "all5Stars": [
+        "Mavuika",
+        "Citlali",
+        "Furina"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Yumkasaurus",
+        "Gluttonous Yumkasaur Mountain King",
+        "Iktomisaurus",
+        "Wayward Hermetic Spiritspeaker",
+        "Xuanwen Beast",
+        "Solitary Suanni"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Splashscreen_Incandescent_Ode_of_Resurrection.png/revision/latest?cb=20241231230114",
+      "events": [
+        "Shuyu's Baffling Beetle Battle Bowl",
+        "Springtime Charms"
+      ]
+    },
+    {
+      "version": "5.4",
+      "name": "Into the Frame, Dressed in Light",
+      "releaseDate": "2025-02-12",
+      "region": "Liyue",
+      "new5Stars": [
+        "Ifa"
+      ],
+      "all5Stars": [
+        "Ifa",
+        "Xilonen",
+        "Hu Tao"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Eremite Daythunder",
+        "Eremite Desert Clearwater",
+        "Eremite Sunfrost",
+        "Ruin Guard",
+        "Ruin Grader",
+        "Blazing Axe Mitachurl"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/ca/Splashscreen_Moonlight_Amidst_Dreams.png/revision/latest?cb=20250211230105",
+      "events": [
+        "Realm of Tempered Valor",
+        "Reel Ad-Venture"
+      ]
+    },
+    {
+      "version": "5.5",
+      "name": "Chrysanthemum's Bloom in the Mirror's Reflection",
+      "releaseDate": "2025-03-26",
+      "region": "Inazuma",
+      "new5Stars": [
+        "Mizuki"
+      ],
+      "all5Stars": [
+        "Mizuki",
+        "Arlecchino",
+        "Chasca"
+      ],
+      "banner4Stars": null,
+      "abyssF12": [
+        "Hydro Tulpa",
+        "Abyss Lector: Violet Lightning",
+        "Millennial Pearl Seahorse",
+        "Secret Source Automaton: Configuration Device",
+        "Suppression Specialist Mek - Pneuma",
+        "Fluid Avatar of Lava"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/df/Splashscreen_Day_of_the_Flame%27s_Return.png/revision/latest?cb=20250325230457",
+      "events": [
+        "Tournament of Glory in Bloom",
+        "Mushroom Realm Mystery (Event)"
+      ]
+    },
+    {
+      "version": "5.6",
+      "name": "Paralogism",
+      "releaseDate": "2025-05-07",
+      "region": null,
+      "new5Stars": null,
+      "all5Stars": null,
+      "banner4Stars": null,
+      "abyssF12": [
+        "Eremite Stone Enchanter",
+        "Veteran Wind Operative",
+        "Lava Dragon Statue",
+        "Recon Log Mek - Pneuma",
+        "Geological Survey Mek - Pneuma",
+        "Perpetual Mechanical Array"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Splashscreen_Paralogism.png/revision/latest?cb=20250506230100",
+      "events": [
+        "Operation Downpour Simulation",
+        "Legends Ablaze: Cross-Border Brawl"
+      ]
+    },
+    {
+      "version": "5.7",
+      "name": "A Space and Time for You",
+      "releaseDate": "2025-06-18",
+      "region": null,
+      "new5Stars": null,
+      "all5Stars": null,
+      "banner4Stars": null,
+      "abyssF12": [
+        "Secret Source Automaton: Overseer Device",
+        "Iktomisaurus",
+        "Wayward Hermetic Spiritspeaker",
+        "Ruin Grader",
+        "Ruin Drake: Earthguard",
+        "Construction Specialist Mek - Pneuma"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/e6/Splashscreen_Void_Star%27s_Advent.png/revision/latest?cb=20250713003344",
+      "events": [
+        "Reminiscent Regimen: Frenzy",
+        "Battle of Imagined Arrays"
+      ]
+    },
+    {
+      "version": "5.8",
+      "name": "Sunspray Summer Resort",
+      "releaseDate": "2025-07-30",
+      "region": null,
+      "new5Stars": null,
+      "all5Stars": null,
+      "banner4Stars": null,
+      "abyssF12": [
+        "Eremite Floral Ring-Dancer",
+        "Eremite Stone Enchanter",
+        "Eremite Desert Clearwater",
+        "Eremite Sunfrost",
+        "Eremite Daythunder",
+        "Fluid Avatar of Lava"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/08/Splashscreen_Sunspray_Summer_Resort.png/revision/latest?cb=20250821004637",
+      "events": [
+        "Natlan: Plains of Flowing Flames (Event)",
+        "Tracing Vanishing Trails"
+      ]
+    }
+  ]
+}
